@@ -1,27 +1,35 @@
-# Fusion de plusieurs feuilles Excel avec VBA
+# Excel VBA Merge Sheets
 
-Macro VBA permettant de fusionner automatiquement plusieurs feuilles d'un classeur Excel dans une seule feuille nommée **Fusion**.
+A VBA macro that automatically merges several worksheets of an Excel workbook into a single sheet named `Fusion`.
 
-## Fonctionnalités
+## Features
 
-- Fusionne toutes les feuilles d'un classeur dans une feuille unique
-- Copie l'en-tête une seule fois
-- Ignore les feuilles vides
-- Version avec ou sans feuille source
+- Merges every sheet of the workbook into one sheet.
+- Copies the header row only once.
+- Skips empty sheets.
+- Two versions: with or without a column identifying the source sheet.
+
+## Repository contents
+
+| File | Description |
+|---|---|
+| `fusion_feuilles.bas` | VBA module containing the macros |
+| `LICENSE` | MIT License |
 
 ## Installation
 
-1. Ouvrir Excel
-2. ALT + F11
-3. Insertion > Module
-4. Importer le fichier `.bas`
+1. Open Excel and press ALT + F11 to open the VBA editor.
+2. Choose Insert > Module, or use File > Import File.
+3. Import `fusion_feuilles.bas`.
+4. Save the workbook in a macro-enabled format (.xlsm).
 
-## Utilisation
+## Usage
 
-Exécuter :
-- FusionnerFeuilles
-- ou FusionnerFeuillesAvecSource
+Run one of the two macros (ALT + F8):
 
-## Licence
+- `FusionnerFeuilles`: merges all sheets into `Fusion`.
+- `FusionnerFeuillesAvecSource`: merges all sheets into `Fusion` and keeps track of the sheet each row comes from.
 
-Libre utilisation.
+## License
+
+Released under the MIT License. See [LICENSE](LICENSE).
